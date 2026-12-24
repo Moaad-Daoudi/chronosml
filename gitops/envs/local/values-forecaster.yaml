@@ -10,8 +10,8 @@ name: forecaster
 port: 8002
 
 image:
-  repository: ghcr.io/fatima-achbout/chronosml-forecaster
-  tag: '07a2f93'
+  repository: ghcr.io/moaad-daoudi/chronosml-forecaster
+  tag: '0d8bb35'
 
 env:
   FORECAST_REFRESH_SECONDS: '30'

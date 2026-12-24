@@ -12,8 +12,8 @@ name: inference-api
 port: 8000
 
 image:
-  repository: ghcr.io/fatima-achbout/chronosml-inference-api
-  tag: '07a2f93'
+  repository: ghcr.io/moaad-daoudi/chronosml-inference-api
+  tag: '0d8bb35'
 
 env:
   KAFKA_BOOTSTRAP_SERVERS: redpanda.chronosml-data.svc.cluster.local:9092
